@@ -213,6 +213,50 @@
 
 **按 Table 1 加热杀灭旋毛虫 ≠ 达到沙门氏菌致死。** askFSIS 明确：**144 °F 瞬时或 Table 1 其他组合「do not achieve sufficient lethality of *Salmonella*」**，故这类产品仍属 **NRTE**，**须加贴 Safe Handling Instructions**。
 
+### ⭐⭐ 两张清单：哪些猪肉产品能判 NRLTO，哪些不能
+
+**依据**：FSIS Directive 7320.1 Rev.2（2021-03-11，本卡配套文件）III.D 与 III.E。
+
+**✅ 正面清单（III.D）——可判 NRLTO**（因「**通常会被充分烹熟**」且**带 SHI**）：
+
+- **生鲜猪肉**（raw 或 uncured）
+- **含猪肉肌肉/组织的新鲜未熏香肠**
+- **bacon 与 jowls**
+
+⚠️ 均原属 **9 CFR 318.10(a)**。⚠️ **但 NOTE 要记清**：FSIS 删 318.10(a)(1) 时**没有**新设「生鲜猪肉必须标经确认烹饪说明」的要求；**企业若自愿标，就必须经确认**。
+
+**⚠️ 负面清单（III.E）——须用前提方案或 CCP**：
+
+| 产品 | 为什么 |
+| --- | --- |
+| **绞肉混合物**（猪肉+牛肉、猪肉+其他配料） | 外观难辨 |
+| **含猪肉肌肉组织的禽类产品** | 同上 |
+| **培根包裹产品** | 同上 |
+| **裹粉猪肉** | 同上 |
+| **深色酱汁中生腌猪肉** | 同上 |
+| **含改色配料**（annatto、红酒、paprika、红椒）的猪肉 | 同上 |
+| **腌制猪肉（cured pork）** | 同上 |
+| **腌制并烟熏猪肉** | 同上 |
+
+⚠️ **判断标准不是产品名称，而是「消费者能否目视判断已充分烹熟」**（原文：one or more processing steps make it difficult for the consumer to visually determine whether the product has been fully cooked）。
+
+### ⭐ 6.5-log10 沙门氏菌与旋毛虫的关系（最易答错处）
+
+| RTE 致死方式 | 沙门氏菌验证能否覆盖旋毛虫 |
+| --- | --- |
+| **靠烹熟** | ✅ **可以**——6.5-log10 组合**亦有效** |
+| **靠发酵 / 盐腌 / 干燥** | ❌ **不可**——**无对比研究**，原文「should not rely on procedures validated only for Salmonella」 |
+
+⚠️ **只适用于 RTE 产品，不可外推到 NRTE。**
+
+### ⭐ Option 3 标签的三项必备要素（V.B）
+
+1. **主展示面板显著声明为 NRTE**——如「Cook Thoroughly」「Ready to Cook」
+2. **能产出 RTE 的烹饪说明**——如「Cook to 145 °F … rest 3 minutes」
+3. **生鲜产品或猪肉配料为 NRTE 时，须有 SHI**
+
+⚠️ **两条反直觉规定**：① **主展示面板已标温度，可省掉「Cook Thoroughly」**；② **SHI 不能代替前两项，且须与之分开独立呈现**。
+
 ### 一个非常实用的判断
 
 指南明写：**生鲜与 NRTE 猪肉无须处理**，因为「**customarily well-cooked**」（通常会被充分烹熟）——**这就是多数企业能把生鲜猪肉判为 NRLTO 的依据**。

@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十五批共 **73 份 sources / 43 张 capabilities / 120 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十六批共 **74 份 sources / 43 张 capabilities / 121 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -916,3 +916,63 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - **改动文件**：新增 `sources/FSIS-Guideline-Trichinella-Parasitic-Hazards-Pork-2018.md`（约 127 KB）；**更新** `references/capabilities/swine-slaughter.md` §七（补入三表与 HPP/辐照参数）；`SKILL.md`（触发词约 10 个、路由表 +1、条款直达表 +1、源清单表 +1、缺口清单追加第三十五批、陷阱表 +3）；`overview.md`（本 1m 节、顶部计数）。现为 **73 份 sources / 43 张 capabilities / 120 份 md**。
 - **遗留缺口（诚实标注）**：① **9 CFR Part 149**（U.S. Trichinae Certification Program 本体）；② **AMS Trichinae Analyst Program 详情**；③ **askFSIS 关于 SHI 的问答原文**；④ **ICT 论文**（交叉验证用）；⑤ **Table 3 系列腌制参数完整数值**（本件含但列间关系不可靠）；⑥ 前批遗留：**RPPESP**、**90 FR 40257**、**IPP 指令**、**常规烫毛参数**、**Part 314 / 315**。
 - **旋毛虫这条线至此完整**：**规则本体（83 FR 25302）✅ + 指南（FSIS-GD-2016-0002）✅ + 配套指令（FSIS Directive 7320.1 Rev.2，2021-11-23，未归档但内容已知）**。
+
+## 1n. 2026-12-02 第三十六批（旋毛虫配套指令）：FSIS Directive 7320.1 Rev. 2 全文归档
+
+- 用户提供 `7320.1_0.pdf`（**5 页 / 101 KB**）。全文归档为 `sources/FSIS-Directive-7320.1-Rev2-2021-Trichinella-Domestic-Pork.md`（约 41 KB）；内容并入 `references/capabilities/swine-slaughter.md` §七。
+- ⭐ **旋毛虫这条线至此三层齐全**：
+
+  | 层 | 文件 | 给谁 | 给什么 |
+  | --- | --- | --- | --- |
+  | **法规** | 83 FR 25302 | 社会 | 废除 318.10、改由 HACCP 判定 |
+  | **指南** | FSIS-GD-2016-0002 | **企业** | **技术参数**（温度时间、冷冻、HPP、辐照） |
+  | **指令** | **7320.1 Rev.2（本批）** | **FSIS 检验员** | **怎么核查、查到什么程度、不合格怎么办** |
+
+- **文件身份**：**FSIS Directive 7320.1, Revision 2**，**2021-03-11**（封面 `3/11/21`，元数据 creationDate 2021-03-11），**5 页**，取代 **Rev. 1（2018-06-08）**。DISTRIBUTION: Electronic；OPI: OPPD。
+- ⚠️ **版本日期差异**：第三方镜像（Texas DSHS 转载 MSA 版）标 **2021-11-23**，本件官方抬头与 PDF 元数据均为 **2021-03-11**。**以本件为准。**
+- ⭐⭐ **本批最有价值：两张产品清单**
+
+  **✅ 正面清单（III.D）——可判 NRLTO**（因「通常会被充分烹熟」且带 SHI）：**生鲜猪肉（raw/uncured）**、**含猪肉肌肉/组织的新鲜未熏香肠**、**bacon 与 jowls**——均原属 **9 CFR 318.10(a)**。
+  ⚠️ **III.D 的 NOTE**：FSIS 删 **318.10(a)(1)** 时**未新设**「生鲜猪肉须标经确认烹饪说明」的要求；**但企业自愿标就必须经确认（validated）**。
+
+  **⚠️ 负面清单（III.E）——须用前提方案或 CCP**：
+
+  | 产品 | 共同特征 |
+  | --- | --- |
+  | **绞肉混合物**（猪肉+牛肉、猪肉+其他配料） | 一个或多个加工步骤使**消费者难以目视判断是否已充分烹熟** |
+  | **含猪肉肌肉组织的禽类产品** | 同上 |
+  | **培根包裹产品** | 同上 |
+  | **裹粉猪肉** | 同上 |
+  | **深色酱汁中生腌猪肉** | 同上 |
+  | **含改色配料**（annatto、红酒、paprika、红椒粉等）的猪肉 | 同上 |
+  | **腌制猪肉（cured pork）** | 同上 |
+  | **腌制并烟熏猪肉（cured and smoked pork）** | 同上 |
+
+  ⚠️ **判断标准不是产品名称，而是「消费者能否目视判断已充分烹熟」**（原文：「one or more processing steps make it difficult for the consumer to visually determine whether the product has been fully cooked」）。
+- ⭐⭐ **III.F：6.5-log10 沙门氏菌与旋毛虫的关系（最易答错处）**
+
+  | RTE 致死方式 | 沙门氏菌验证能否覆盖旋毛虫 |
+  | --- | --- |
+  | **靠烹熟（cooking）** | ✅ **可以**——「time/temperature/relative humidity combinations validated to achieve sufficient reductions in *Salmonella* (i.e., a **6.5-log10** reduction) will **also be effective at addressing *Trichinella***」 |
+  | **靠发酵 / 盐腌 / 干燥** | ❌ **不可**——「there are **no published studies comparing** the lethality rate of *Salmonella* to the destruction of *Trichinella* … establishments **should not rely on procedures validated only for *Salmonella***」 |
+
+  ⚠️ **此结论只适用于 RTE，不可外推到 NRTE。**
+- ⭐⭐ **Option 3 标签三要素（V.B）**：
+
+  | 序 | 要素 |
+  | --- | --- |
+  | **1** | **主展示面板显著声明为 NRTE**——如「Cook Thoroughly」「Ready to Cook」 |
+  | **2** | **能产出 RTE 的烹饪说明**——如「Cook to an internal temperature of **145 °F** … allow to rest for **3 minutes** before serving」 |
+  | **3** | **生鲜产品或猪肉配料为 NRTE 时，须有 SHI** |
+
+  ⚠️ **两条反直觉规定**：
+  1. **主展示面板若已标「145 °F」，可省掉 B.1 的「Cook Thoroughly」**（B.1 NOTE）；
+  2. **SHI 不能代替前两项，且须与前两项分开、独立呈现**（V.E NOTE：「need to be separate and distinct from the SHIs」）。
+- **IPP 五项职责（IV）**：**A** 周会向管理层通报本指令 → **B** 告知企业可用「充分烹熟 + SHI」支持 III.D 产品的 NRLTO 判定 → **C** 对 III.E/III.F 产品在 **Directive 5000.1**（例行 HACCP 验证）或 **Directive 5000.6**（HAV 任务）中审查危害分析 → **D** ⚠️ **认定企业未能支持时，依 9 CFR 500.2 启动监管控制行动**并记录不符合项 → **E** 疑问向主管或 **EIAO** 求助。
+- **V.D 标签批准路径**：标「Cook thoroughly」可按 **9 CFR 412.2 通用批准**，**除非**落入 **9 CFR 412.1 的四类**（**临时批准标签**／**仅供出口的偏离标签**／**宗教豁免产品标签**／**含特殊声明或声称的标签**）；须依 **9 CFR 317.8(a)** 核查不含虚假或误导。标签副本保存依 **9 CFR 320.1(a)(11)** 与 **381.175(b)(6)**。
+- **V.E 含完整示例标签**：**Smoked, Cured Pork Sausage**——主展示面板「Keep Frozen」「COOK THOROUGHLY」「NET WEIGHT: 8 OZ」+ 配料表；背面板烹饪说明（145 °F、静置 3 分钟）+ **SHI 全文**。
+- **III.C 的立场**：牧场猪与野猪**更易接触旋毛虫**，但 **FSIS 对野猪及其产品没有特殊额外要求**；**III.I** 再次重申指南是「best practice recommendations … does not represent regulatory requirements」。
+- ⚠️ **一项制度变化**：本指令 **eliminates the verification instructions specific to exports**——原在 **FSIS Directive 9000.1 第二章（Export Certification）**，出口旋毛虫核查改由该指令与出口库处理。
+- ⚠️ **原件 OCR 错字（保留原样并标注）**：「**This procluct**」（product）、「Keep hot **fcxx:ls** hot」（foods）。
+- **改动文件**：新增 `sources/FSIS-Directive-7320.1-Rev2-2021-Trichinella-Domestic-Pork.md`（约 41 KB）；**更新** `references/capabilities/swine-slaughter.md` §七（补入两张清单、6.5-log10 关系表、Option 3 标签三要素）；`SKILL.md`（触发词约 10 个、路由表 +1、条款直达表 +1、源清单表 +1、缺口清单追加第三十六批、陷阱表 +3）；`overview.md`（本 1n 节、顶部计数）。现为 **74 份 sources / 43 张 capabilities / 121 份 md**。
+- **遗留缺口（诚实标注）**：① **9 CFR Part 149**（U.S. Trichinae Certification Program 本体）；② **AMS Trichinae Analyst Program 详情**；③ **askFSIS SHI 问答原文**；④ **ICT 论文**（交叉验证用）；⑤ **Table 3 系列腌制参数完整数值**（指南内含但列间关系不可靠）；⑥ **9 CFR 500.2 / 412.1 / 412.2 / 317.8(a) / 320.1(a)(11) / 381.175(b)(6)**（本指令援引）；⑦ **FSIS Directive 9000.1**（原含出口旋毛虫核查）；⑧ 前批遗留：**RPPESP**、**90 FR 40257**、**IPP 指令（2026-07-20 生效日版）**、**常规烫毛参数**、**Part 314 / 315**。
