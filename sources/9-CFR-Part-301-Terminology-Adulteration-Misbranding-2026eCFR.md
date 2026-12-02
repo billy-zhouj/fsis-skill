@@ -351,6 +351,8 @@ Editorial Note: For FEDERAL REGISTER citations affecting § 301.2, see the List 
 
 > **结论**：`Adulterated` 与 `Misbranded` 两个定义在两套体系里**用的是同一模板**，唯一的实质性条文差异是 **§301.2 多一个第 9 款（margarine）**。所以「鱼的掺假标准与红肉不同」这个说法在**实体内容上几乎不成立**——差别在**主语**与**款数**，不在判定逻辑。这解释了为什么 14,000.1 IV.I 可以放心地让 CSI 引 §301.2(3)：那一款的措辞在 §531.1(3) 里一模一样，引哪一条都不会歪曲标准。
 
+> ✅ **来路补注（2026-12-02 第十九批，据 80 FR 75590 序言 VIII.B）**：这层关系在立法文件里有直接表述——「In proposed 9 CFR part 531, FSIS **used the same definitions** for the catfish inspection regulations as the meat inspection regulations (**9 CFR 301.2**). The Agency proposed to add definitions for “catfish,” “catfish byproduct,” “catfish food product,” “catfish product,” “farm-raised,” and some other terms.」即在**提案阶段**是**沿用** §301.2 并新增鱼专属术语；**终版**因 2014 农场法案**删除 catfish 及其定义、改为 fish**（「any fish of the order Siluriformes, whether live or dead」）。所以更精确的说法是：**§531.1 是以 §301.2 为模板逐条改写而成，不是独立起草**。见 `capabilities/siluriformes-origin-80fr75590` §4.3。
+
 ### 三、Part 301 对鱼的适用性（必须讲清的一层）
 
 | 问题 | 结论 | 依据 |

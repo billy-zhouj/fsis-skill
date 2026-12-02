@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第十八批共 **57 份 sources / 28 张 capabilities / 89 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第十九批共 **58 份 sources / 29 张 capabilities / 91 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -299,3 +299,26 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - **原件缺陷（已归位去重、未改实质文字）**：① **§301.1 被打印版错排到 §301.2 适用范围段之后**；② **§301.2 的 (a)(b) 适用范围段被夹入页脚**（中间插入「This content is from the eCFR and is authoritative but unofficial.」）；③ **Misbranded (8)(9)(10)(11)(12) 在打印版中重复一次**（p.5→p.6 交界视觉块重复，**非法规重复设款**），已去重；④ **`paragraphs (aa)(2)(ii)…` / `paragraph (vv)(7)(ii)` / `paragraph (zz)` 中的 `aa`/`vv`/`zz` 是 eCFR enhanced display 的款索引标签，不是法规正文**，保留原样并加注；⑤ `Meat.` 项下的 `[Reserved]` 是曾删除保留的款，非排版错误。
 - 索引同步：`SKILL.md`（description 触发词约 25 个、cangjie.source、路由表新增一行、条款直达表新增 §301 行并扩展 §531.1 行、缺口清单追加第十八批、陷阱表新增六条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行、条文原文行加入 301）、`overview.md`（本 0v 节、顶部计数）。现为 **57 份 sources / 28 张 capabilities / 89 份 md**。
 - **遗留缺口（诚实标注）**：Part 301 引用的 **11 个 Part 本包多数未归档**——**309**（宰前检验）/ **311**（冷藏处置）/ **312**（官方器具）/ **313**（人道屠宰，**对鱼不适用**）/ **314**（判废物料，§314.3、§314.10）/ **315**（熟制豁免）/ **316**（检验图记）/ **317**（标签）/ **319**（身份与装填标准）/ **325**（运输，§325.11、§325.13）/ **327.6**（进口检验）。另 **§301.1 的 `[69 FR 254, 2004-01-05]` 修订内容**未追溯；**§531.1 `U.S. Detained` 与 `U.S. Retained` 的具体分别**未细拆（本包只确认二者并存且 `U.S. Detained` 为鱼专属）；本卡**不提供**任何掺假/错标的判定阈值、案例或量化标准——只有条文定义本身。
+
+## 0w. 2026-12-02 第十九批补档：80 FR 75590 终版规则（鲇形目制度的立法源头）
+
+- 用户上传 `G:/下载/80 FR 75590.pdf`（41 页 / 526 KB），即 **2015-12-02《联邦公报》第 80 卷第 231 期第 75590–75630 页**，Docket No. FSIS–2008–0031，RIN 0583–AD36，终版规则《Mandatory Inspection of Fish of the Order Siluriformes and Products Derived From Such Fish》。经 `pymupdf4llm` 版面分析转换（原件含完整文本层，非 OCR），做页眉页脚清除、标题层级重构、引号与破折号还原，**未改动任何实质文字**，全文归档为 `sources/FR-2015-75590-Siluriformes-Final-Rule.md`（约 296 KB / 41 页）。
+- **补齐的缺口**：第十七批曾明示「**80 FR 75590 终版规则本体未归档**」，本批闭合。这条规则一次改写 **20 个 Part**（Part 300、441 与 Subchapter F 全章 530/531/532/533/534/537/539/540/541/544/548/549[Reserved]/550/552/555/557/559/560/561），是鲇形目制度的**出生证明**。
+- **本批的定位：本包此前所有卡讲「是什么」，这批补上「为什么」。** 前 700 行是序言（preamble）——FSIS 为什么这么写、评论怎么质疑、FSIS 怎么答复。本包积累的诸多「为什么」终于都能接到原话上。
+- **核心收获十条**：
+  1. **鱼没有宰前宰后检验、没有人道屠宰，是 2008 农场法案 §10016(b) 直接新增 21 U.S.C. 625 写入法律的排除**（603、604、605、623 四类），**不是 FSIS 的解释或简化**。同一法案还修订 **21 U.S.C. 606(a)(b)**，要求检验时考虑鱼的养殖与运输条件——**这才是 Part 534 的真正依据**，比 534 的具体条文早七年。
+  2. **「整目」是 2014 农场法案 §12106 改的**：2008 年写的是「catfish, as defined by the Secretary」，2014 年替换为「all fish of the order Siluriformes」。**巴沙鱼、塘鲺被纳入不是 2008 年的原意**。2014 年 2 月 7 日生效，并指令 FSIS 与 FDA 协商、避免重复检验、签 MOU（**2014-04-30 签署**）。
+  3. ⭐ **管得宽（整目），叫得窄（鮰科）**——这是本批最重要也最容易答错的一条。2014 年农场法案**从 FMIA 中删掉了「catfish」一词**，FSIS 由此推论「Congress **left FSIS free to use the FD&C Act's definition of “catfish”**」，于是 §541.7 只允许 **Ictaluridae** 标 catfish（依 **FD&C Act 21 U.S.C. 321d(a) 与 343(t)**，2002 农场法案采纳）。**管辖范围 = 整目；标签可用名 = 鮰科。**
+  4. **`slaughter` 的定义是本规则确立的**：§531.1「**intentional killing under controlled conditions**」。FSIS **拒绝**按「去头」定义（有加工商建议「头被去除时」、行业协会称发生在去头机处），也**不定义 slaughterhouse**。并给出判例式表述：**掉在加工厂收鱼区地面躺到死的鱼，按 FMIA 属掺假、不得作食品**。这解释了 §540.1 死鱼红线的逻辑——「非屠宰死亡」= 不是在可控条件下被故意杀死；途中死亡的例外是关于**入场与分拣**，不是关于**可作食品**。
+  5. **`farm-raised` 涵盖浮式网箱**。§531.1 是「grown under controlled conditions, **within an enclosed space**, as on a farm」；外国政府曾抗议该定义不合理（其国以浮式网箱为主），FSIS 明确答复该定义「intended to cover a variety of fish-raising methods, including … **pools and floating cages**」。**实务后果直接**：浮式网箱巴沙鱼属 farm-raised，适用「养殖鱼残留与物种鉴定均不扣留检验标志」；误判为 wild-caught 会得出相反结论。
+  6. **野生鱼与养殖鱼不要求分隔**。消费者团体要求加工时分隔，FSIS 明确「**does not see the need for requiring the segregation**」，理由是对二者都检验并检测金属、染料、农药与兽药残留；野生鱼风险走 **HACCP（§417.2）** 处理，FSIS 验证。
+  7. **标注的两层结构（不强制 ≠ 不必标）**：**FMIA 层不强制**（无义务标 farm-raised / wild-caught，可自愿标，不得虚假误导，且**免前置批准**，依 §412.1(c)(3) 与 §541.7(g)）；**但零售 COOL 层强制**——§541.7(b) 要求零售商销售的 covered commodity 原产国声明符合 AMS **7 CFR 60.200 / 60.300**，而「AMS regulations **require method of production information (wild or farm-raised)**」。只答一层都错。
+  8. **检验不是「continuous」**。FSIS 依 **FMIA 606(b)（21 U.S.C. 606(b)）** 解释为**每班次一次**，并引 2014 农场法案联席会议声明论证国会的「continuous」是日常语义（不中断）而非蛋制品式全程在场。**2016 年实施时**：宰杀与宰杀加工企业**每日全部生产时段**派驻；**仅加工企业至少每季度**一次。⚠️ 这是当年计划，现行频次看 5000.1。
+  9. **无 custom 豁免、无产量豁免**。原文「the amended FMIA did **not** provide an exemption for custom catfish slaughter and processing facilities」；有评论请求「每周加工低于 **10,000 lb（约 4,536 kg）** 的企业豁免」被拒，且「the exemptions for custom and farm slaughter and processing or other exemptions **do not apply to fish (21 U.S.C. 623)**」；Part 534 适用于「**all farms** that supply fish to Federal establishments, **regardless of the size of the farm**」。**零售店/餐馆现场宰杀是唯一豁免通道**（§532.3，模型禽类 §381.10，依据 21 U.S.C. 661(c)(2)）；数量上限 **单个家庭 75 lb（约 34 kg）/ 非家庭消费者 150 lb（约 68 kg）**。
+  10. **残留限值的设定权在 EPA 与 FDA，不在 FSIS**。FSIS 答复「EPA and FDA have **statutory authority for establishing antibiotic and other animal drug tolerances**」，FSIS 只做组织检测验证，超标按 **§539.2** 判定掺假与判废。这也解释了本包一直找不到「孔雀石绿限值」的原因：**美国对孔雀石绿是禁用无耐受量**，判定走「检出即违规」。
+- **终版相对提案的十项实质变更**（Executive Summary）：catfish→fish 全文替换；零售豁免纳入现场宰杀；§539.1(d) 收紧为「**unusual** gross deformities **caused by disease or chemical contamination**」；§541.7 catfish 仅限 Ictaluridae；非即食产品加**安全处理说明**（rationale 与 statements 均含 fish）；零售 COOL 须标**生产方式**；Part 557 与 2014-09-19 进口规则（**79 FR 56220**）对齐；纳入 Part 560 州联邦协议与州指定；§532.2 书面召回计划与 §537.3 通知；§541.2(d) **整条去内脏鱼**须带图记或装进带图记的容器。另有一项常被误传的要点需注明：**包冰衣鱼净重按 NIST Handbook 133 的「刚性状态」测定**，这是计量口径，不是允许包冰的额度。
+- ⚠️ **效力边界（必须反复强调）**：本件是**历史立法文本**。修法正文中的条文**已被后续修订**（本包已核实至少 **§537.2**、**§560.4**（90 FR 27227, 2025）、**Part 557**（2019 年 84 FR 59678 中国等效认定））。**引用现行条文一律回 eCFR 与本包 Subchapter F 各 Part 源**；本件只能用于**立法原意 / 条文沿革 / 评论答复**。
+- **交叉注记（三处）**：`csi-fish-14000.1` 补上「FMIA 四节不适用的来路是 21 U.S.C. 625」与「§534.2 采样的定位是 case-by-case, for cause」；`sources/9-CFR-Part-301-…md` 校勘补记补上「§531.1 **以 §301.2 为模板逐条改写**而成，不是独立起草」（序言 VIII.B 原话：「FSIS **used the same definitions** for the catfish inspection regulations as the meat inspection regulations (9 CFR 301.2)」）。
+- 索引同步：`SKILL.md`（description 触发词约 30 个、cangjie.source、路由表新增一行、条款直达表新增 80 FR 75590 行、缺口清单追加第十九批、陷阱表新增六条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行）、`overview.md`（本 0w 节、顶部计数）。现为 **58 份 sources / 29 张 capabilities / 91 份 md**。
+- **遗留缺口（诚实标注）**：① **2008 农场法案**（Pub. L. 110–246）与 **2014 农场法案**（Pub. L. 113–79）**本体**未归档；② **FMIA 法条正文**（21 U.S.C. 601–695）未归档——本件反复援引 601(w)(2)、601(m)、602、603–607、610、621、623、625、661(c)(2)，但均未附条文原文；③ **2011 提案**（76 FR 10434）未归档（本件只转述要点与终版差异）；④ **FSIS 风险评估本体**（2014-12 更新版）未归档（本件只引结论：孔雀石绿 9%、龙胆紫 2% 阳性；沙门氏菌为优先危害）；⑤ **FSIS–FDA MOU**（2014-04-30）未归档；⑥ **2014-09-19 进口规则**（79 FR 56220）未归档；⑦ **AMS 7 CFR part 60**（COOL）未归档；⑧ 残留限值数值仍在 **21 CFR part 556** 与 **40 CFR part 180**，未归档。
+- **转换质量说明**：三栏跨栏断句**未逐处合并**（如 DATES 段「adequate documentation / showing the equivalence…」），引用时按语义接读，不影响内容准确性；**脚注保留原位**（[1]–[10] 散落相关段落之后）；**27 行表格**由几何检测还原，单元格存在三栏切分造成的连字（如 `In-`/`dustry`），引用数值须核原页。
