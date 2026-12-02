@@ -6,8 +6,9 @@
 |---|---|
 | 写/审 SSOP；416.12–416.17 五件套；每日记录 6 个月；纠偏三要素；低于每日频率（LTD）卫生程序 | capabilities/ssop-416.md |
 | SSOP 模板长什么样；pre-operational 与运营中程序怎么分；设备拆洗五步；感官卫生检查；再调理 reconditioning 免逐次记录；48 小时现场/24 小时可取/6 个月；四张记录样表；416 条文原文 | capabilities/ssop-model-2020.md |
-| 416 底线：虫害计划、水源/井水半年复验、回用水分级、化学品安全证明、工服、不可食用容器 | capabilities/ssop-416.md（义务）+ capabilities/sps-guide.md（达标方法） |
+| 416 底线：虫害计划、水源/井水半年复验、回用水分级、化学品安全证明、工服、不可食用容器 | capabilities/ssop-416.md（义务）+ capabilities/sps-guide.md（达标方法）+ capabilities/sps-verification-416.md（检验员怎么验、怎么判） |
 | SPS 底线某条具体怎么达标；回用水监测指标/行动限（浊度 NTU、周检微生物、氯 1-5ppm）；冰回用细则；屠宰线回用；厂界书面划定（原 7640.1，已撤销）；FIFRA；1999 Food Code 对应条 | capabilities/sps-guide.md（全文 sources/FSIS-SPS-Compliance-Guide-2016.md） |
+| SPS 某条**检验员怎么验**、观察清单、两问法判定、NR 记在哪个任务、§416.1 引用条件、SPS 要不要每日记录、冷凝水三分法、回流与真空破除器、custom-exempt 适用除外、屠宰期偶然污染判定 | capabilities/sps-verification-416.md（全文 sources/FSIS-SPS-IPP-Training-Module-2016.md，FSIS 官方 IPP 培训模块 2016-11-29，2,570 行；⚠️ 教材非法规） |
 | U.S. Rejected 封签谁贴谁摘；不卫生状态即违法 | capabilities/ssop-416.md（另见 fsis-verification） |
 | 写/审 FSIS HACCP；417.2 危害分析七类清单；CCP 偏离后产品处置；417.4 确认；发货前记录复核；417.7 培训职能 | capabilities/haccp-417.md |
 | 从零写一份 HACCP 计划：预备五步、417.2(b)(1) 九类加工类别、七原则、NACMCF CCP 判定树、Attachment 1–8 八张工作表、关键限值来源、1 年/2 年记录期、发货前复核签字人；FSIS-GD-2020-0008 | capabilities/haccp-plan-guidebook.md |
@@ -48,6 +49,7 @@
 | 1996 PR/HACCP 最终规则全文（61 FR 38805–38989，1996-07-25，Docket 93-016F，185 页 / 30,937 行；preamble 逐条答复 + 9 CFR 304/308/310/320/327/381/416/417 amendatory 文本 + Appendix E 危害分析示例表 TABLE 7–10 + 经济影响分析） | sources/61-FR-38805-PRHACCP-Final-Rule-1996.md；能力卡 capabilities/pr-haccp-1996-legislative-history.md（**历史立法文本，非现行法规**；长句 4128/4128 命中、同口径词袋零丢失） |
 | 家禽冷却要求合规指南全文（FSIS-GD-2014-0014，2014-10，6 页；p.3 现行 §381.66(b)(1)(i)(ii)/(b)(2)/(b)(3)/(e) 条文引述 + p.4–5 旧规 safe harbor A–H 八款 + p.5–6 SIP waiver 替代程序四条示例 + 60 天评论期与 Docket Clerk 地址） | sources/FSIS-GD-2014-0014-Chilling-Requirements-Compliance-Guide.md；能力卡 capabilities/chilling-requirements-2014.md（**指南无法律效力**，法条锚点 §381.66(b)；长句 69/69 命中、同口径词袋零丢失） |
 | SPS 合规建议全文（Comments/Food Code/Other Sources） | sources/FSIS-SPS-Compliance-Guide-2016.md |
+| FSIS 官方 IPP 培训模块《Sanitation Performance Standards》（416.1–416.6 逐条四段式 + 4 套 Workshop + 执法阶梯 + Form 5400-4 + 5000.1 对照表） | sources/FSIS-SPS-IPP-Training-Module-2016.md |
 | 5000.1 / 5000.4 / 5000.5 / 5000.6 指令原文 | sources/ 对应文件 |
 | 海关总署 230 号公告及附件原文（中国侧一手文件） | sources/GACC-Announcement-2019-No230.md、sources/GACC-Annex-Catfish-Requirements-2019.md |
 | 中国海关官方检验员作业规程全文（《出口水产品检验检疫监管作业指导书》附1，含附1-1 岗位能力评估指南、附1-2 物种形态验证、附1-3 运输要求、附1-4 标签要求、附1-5 掺杂与错贴标签定义、附1-6 官方检验记录、附1-7 开工前卫生验证记录、附1-8 装运前验证记录） | sources/GACC-Inspection-Workbook-Annex1-US-Catfish-Special-Provisions.md；能力卡 capabilities/gacc-inspection-workbook.md（**内部作业文件、无文号无日期**，非法定效力；作为中国侧实际执法尺度使用，法律意见仍回 9 CFR 与 230 号公告） |

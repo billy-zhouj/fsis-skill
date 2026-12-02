@@ -15,7 +15,7 @@
 ### 语言信号（用户的话里出现这些就应激活）
 - “SSOP 怎么写 / 卫生制度要不要书面”、“每日卫生记录怎么留”、“被开 NR / 被吊标怎么办”、“416 合规怎么满足”。
 ### 与相邻能力卡的区分
-- 与 sps-guide（416.1–416.6 达标路径层）互补——本卡是体系层、它是实操层；与 haccp-417 并列（卫生 vs HACCP 两体系）；与 preop-ssop-5000.4 是“体系设计”vs“开工前验证执行”。
+- 与 sps-guide（416.1–416.6 达标路径层）互补——本卡是体系层、它是实操层；**与 sps-verification-416（416.1–416.6 检验员验证与判定层）互补**——本卡讲体系义务，它讲每一条怎么验、发现状况按哪条开 NR；与 haccp-417 并列（卫生 vs HACCP 两体系）；与 preop-ssop-5000.4 是“体系设计”vs“开工前验证执行”。
 
 ## 法定依据（逐条 + 一句话核心要求）
 **一、静态底线轨道（卫生性能标准，约束"车间处于什么状态"）**
@@ -67,4 +67,4 @@
 ## 审计信息
 - **质量核验**：事实回源通过：§416.13 每日监控、§416.15(b) 纠偏三要素、§416.16(c) 记录 6 个月/现场 48h/可取 24h 精确吻合源文件；SSOP 作为官方企业准入级义务（500.6/500.7 与 HACCP 并列）归属正确。（2026-11-04 逐卡 F1 事实回源，抽样命中源文件）
 - **蒸馏时间**：2026-11-03
-- **源文档**：`sources/9-CFR-Part-416-2026eCFR.md`、`sources/9-CFR-Part-500-Enforcement-2026eCFR.md`、`sources/FSIS-SPS-Compliance-Guide-2016.md`
+- **源文档**：`sources/9-CFR-Part-416-2026eCFR.md`、`sources/9-CFR-Part-500-Enforcement-2026eCFR.md`、`sources/FSIS-SPS-Compliance-Guide-2016.md`、`sources/FSIS-SPS-IPP-Training-Module-2016.md`（SPS 检验员验证口径，见 `sps-verification-416`）
