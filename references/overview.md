@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十三批共 **71 份 sources / 43 张 capabilities / 118 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十四批共 **72 份 sources / 43 张 capabilities / 119 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -818,3 +818,56 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - **猪屠宰整合卡的内容结构**（`swine-slaughter`）：一、2026 新规；二、两种检验体系；三、检验速率表（Table 1/TABLE 4）+ NSIS 线速；四、NSIS 企业四项义务（§310.23/.26/.27）；五、猪专属宰前与判废条款速查（§309.3 猪瘟、§309.5 猪丹毒、§311.3/.5/.6/.20/.22/.24/.30、§311.2(e)(f) 猪结核）；六、**烫毛与烫池（仅有 §310.9 炭疽场景，无常规烫毛参数）**；七、**三个答不了的地方**（猪沙门氏菌标准、旋毛虫、冷却）；八、猪的给药与残留；九、与其他体系的分界表。
 - **改动文件**：新增 `sources/FR-2026-10186-91-FR-29887-Visual-Post-Mortem-Inspection-Swine.md`、`references/capabilities/swine-slaughter.md`；`SKILL.md`（触发词约 10 个、路由表 +1、条款直达表 +1、源清单表 +1、缺口清单追加第三十三批、陷阱表 +3）；`capability-index.md`（能力卡表 +1、源清单表 +1）；`overview.md`（本 1k 节、顶部计数）。现为 **71 份 sources / 43 张 capabilities / 118 份 md**。
 - **遗留缺口（诚实标注）**：① **猪旋毛虫**——FSIS 2016 合规指南（**Option 1–5 五路径**：验证检测〔磁力搅拌器混合样本消化法，5 g 舌/咬肌/膈肌/颈部肌肉；散养猪用膈肌/前腿/舌〕／APHIS 认证计划〔**9 CFR part 149**〕／NRTE 标签／销毁处理〔**加热·冷冻·腌制·HPP·辐照**〕／自建等效）与 **83 FR 25302**（2018-05-31）、**9 CFR 318.10(e)**（TALP，拟终止）——⚠️ **本包已有路径与数值，但无条文原文**；② **RPPESP 抽样计划**；③ **拟议规则 90 FR 40257**（2025-08-19）；④ **FSIS 2026-07-20 生效日发布的 IPP 指令**（实务操作细节）；⑤ **常规烫毛温度时间**（本 Part 不规定）；⑥ **猪的屠宰后冷却条款**（仅 GD-2014-0014 指南级）；⑦ 前批遗留：**Part 314**（判废处置）、**Part 315**（熟制加工）、**§314.10** 等。
+
+## 1l. 2026-12-02 第三十四批（旋毛虫专题）：83 FR 25302 旋毛虫控制法规废除
+
+- 用户上传 `2018-11300.pdf`（**24 页 / 1.15 MB**）。全文归档为 `sources/FR-2018-11300-83-FR-25302-Elimination-Trichinae-Control-Regulations.md`（约 151 KB）；并入 `references/capabilities/swine-slaughter.md` §七。
+- **文件身份**：**83 FR 25302–25325**，**2018-05-31** 发布，**Docket No. FSIS–2015–0036**，**RIN 0583–AD59**，**FR Doc. 2018–11300**，**最终规则**，**2018-07-30 生效**。历史：2001-02-27 拟议 **66 FR 12590**；2016-03-28 补充拟议 **81 FR 17337**。
+- ⚠️ **本批先纠正一个措辞问题**：上一轮我说「旋毛虫有官方规范」，容易被读成「仍是强制要求」。**准确表述**：本规则标题是「**Elimination** of Trichinae Control Regulations」——**是废除，不是新设**。
+  > 「FSIS is amending the Federal meat inspection regulations to **eliminate the requirements** for both RTE and NRTE pork and pork products to be **treated to destroy trichinae** (*Trichinella spiralis*) because the regulations are **inconsistent with** the HACCP regulations, and because these **prescriptive regulations are no longer necessary**.」
+- **现行义务结构**：
+
+  | 企业判定 | 须做什么 |
+  | --- | --- |
+  | 旋毛虫 **RLTO**（合理可能发生） | 在 **HACCP 计划或前提方案**中处理 |
+  | 旋毛虫 **NRLTO** | **须有文件支持该判定**（**9 CFR 417.5(a)(1)**） |
+
+  执法后果：FSIS 认定 HACCP 体系不充分 → **扣留措施（withholding action）或暂停检验（suspension）**（**9 CFR 500.4(a)**）。
+- **26 项法规修订（■1–■26），12 个 Part**，关键几项：
+
+| 项 | 内容 |
+| --- | --- |
+| **■6** | ⭐ **§318.10 [Removed and reserved]**——旋毛虫处理条款本体废除 |
+| **■7** | **Part 318 Subpart G（§§318.300–318.311）[Removed and reserved]** |
+| **■19** | **Part 381 Subpart X（§§381.300–381.311）[Removed and reserved]** |
+| **■24** | ⭐ **新设 9 CFR Part 431**（Thermally Processed, Commercially Sterile Products，§431.1–§431.12） |
+| **■21** | **§417.2(b)(3)**：按 Part 431 生产 → HACCP **无须处理**微生物污染危害 |
+| **■12 / ■18** | **§320.1(b)(6)** 与 **§381.175(b)(3)**：罐头记录统一指向 **Part 431** |
+| **■2 / ■26** | 定义与交叉引用中的「318 subpart G」改为「part 431」 |
+| **■14 / ■16** | 删除 §325.7 中「pork that has been refrigerated to destroy trichinae」与 §331.5 中未处理即 RTE 猪肉的表述 |
+
+  签署人 **Paul Kiecker, Acting Administrator**。
+- ⚠️ **§318.10 的时间温度组合是「降格」而非作废**：FSIS 视其为**经验证的安全港（safe harbors）**，并**收入旋毛虫合规指南**；**企业可继续沿用，也可自建经验证程序**；FSIS 已更新**出口库**为要求这些数值的国家保留。**引用应引合规指南，不能再引 §318.10。**
+- ⚠️ **TALP 计划终止**（Trichinella Approved Laboratory Program）——**不再有 FSIS 认可的第三方旋毛虫检测实验室目录**。
+- ⚠️ **PQA Plus 的适用边界（本件最有实务价值的一段）**：**可用于原 §318.10(a) 项下生鲜猪肉**；**对原 §318.10(b) 项下产品不足**（风险更高）；**不符合 OIE 标准，故并非所有国家接受**——出口企业**不能仅凭 PQA Plus**，对 318.10(a) 产品应 **PQA Plus + 杀菌处理**。
+- ⚠️ **OIE 无风险隔间四条件**（脚注 1 原文）：**① 猪群受控管理条件；② 至少 24 个月证明无感染的数据；③ 持续验证；④ 偏离时应对计划**（OIE Terrestrial Animal Health Code, 2016）。**FSIS 不强制参与**。
+- ⚠️ **APHIS 美国旋毛虫认证计划存续状态存疑**：有行业评论称「APHIS no longer has the U.S. Trichinae Certification Program」，**FSIS 未直接否认**（仅称「just one option」）。**引用 9 CFR part 149 时须加保留。**
+- ⚠️ **弓形虫（Toxoplasma gondii）一并纳入**：屠宰环节**无直接检测方法**，但可用**与杀旋毛虫相同的加热 / 冷冻 / HPP / 辐照**消除；牧场猪接触**猫粪污染**的土壤/草/饲料/水时风险显著升高。FSIS 保留该节是为「raise awareness」，不代表强制。
+- ⚠️ **合规指南的法律性质**：原文「the compliance guidance represents **best practice recommendations** by FSIS … and **does not represent requirements that must be met**. Establishments may choose to adopt different procedures」。**「指南怎么写的」≠「法规要求什么」。**
+- ⚠️ **必须与旋毛虫区分开的条款**：**猪囊尾蚴（Cysticercus cellulosae）不受本规则影响**——**§311.24 仍要求「准予熟制」**，感染过度者判废。**答「猪的寄生虫怎么处理」时两者必须分开说。**
+- **提取处理**：本 PDF 为**单一文件，未混入其他部门文件**（与 91 FR 29887 不同）。按坐标块**分栏提取**（先按 `x>280` 分左右栏），清除联邦公报页眉页脚共 **48 行**（`Federal Register / Vol. 83, No. 105…` 24 处 + `E:/FR/FM/31MYR2.SGM` 24 处，另含 `VerDate`、`Jkt 244001`、`Frm 000xx`、`Sfmt 4700`、`amozie on DSK3GDR082PROD with RULES2`、`31MYR2`）。**回扫：页眉 0、MYR2 0、VerDate 0、Jkt 0、amozie 0**；**18 个 PART 标题齐全、26 项修订齐全、13 项核心条文全命中**。
+  - ⚠️ **一个重复踩的坑**：清除 `E:/FR/FM/31MYR2.SGM` 时，正则 `r'E://FR...'` 匹配失败（31 FR 那批也犯过同样错误），最终用 `chr(92)` 拼接字符串做精确匹配才清除。**记入方法库：含反斜杠的行一律用字符串相等比较，不用正则。**
+- **改动文件**：新增 `sources/FR-2018-11300-83-FR-25302-Elimination-Trichinae-Control-Regulations.md`；**更新** `references/capabilities/swine-slaughter.md` §七（由「未归档」改为已归档 + 重写义务结构，并修正审计信息）；`SKILL.md`（触发词约 10 个、路由表 +1、条款直达表 +1、源清单表 +1、缺口清单追加第三十四批、陷阱表 +3）；`capability-index.md`（源清单表 +1）；`overview.md`（本 1l 节、顶部计数）。现为 **72 份 sources / 43 张 capabilities / 119 份 md**。
+- **遗留缺口（诚实标注）**：① ⚠️ **旋毛虫合规指南本身仍未归档**——五路径（Option 1–5）、**5 g 取样部位**、灭活温度时间表**都在该指南里**，本包目前只有 83 FR 25302 的转述；② **9 CFR 318.10 原时间温度表全文**（已废除，数值在指南与出口库）；③ **9 CFR 417.2 / 500.4(a)**；④ **OIE Terrestrial Animal Health Code (2016)**；⑤ **APHIS 9 CFR part 149 现状**；⑥ **Part 431 现行 eCFR 版**；⑦ 前批遗留：**RPPESP**、**90 FR 40257**、**IPP 指令**、**常规烫毛参数**、**Part 314 / 315**。
+- **猪屠宰这条线的完整度（四批合起来）**：
+
+  | 环节 | 落点 | 状态 |
+  | --- | --- | --- |
+  | 宰前 | §309（19 条） | ✅ |
+  | 宰后（含 NSIS 与线速） | §310（28 条） | ✅ |
+  | 判废实体标准 | §311（38 条） | ✅ |
+  | 人道屠宰 | §313（7 条） | ✅ |
+  | 2026 视觉检验新规 | 91 FR 29887 | ✅ |
+  | **旋毛虫/寄生虫** | **83 FR 25302** | ✅ **本批（指南本身仍缺）** |
+  | 沙门氏菌标准 | — | ⚠️ **猪无标准**（已确证） |
+  | 判废后处置 / 熟制加工 | Part 314 / 315 | ❌ |
