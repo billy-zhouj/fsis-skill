@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第十九批共 **58 份 sources / 29 张 capabilities / 91 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第二十批共 **59 份 sources / 30 张 capabilities / 93 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -322,3 +322,24 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - 索引同步：`SKILL.md`（description 触发词约 30 个、cangjie.source、路由表新增一行、条款直达表新增 80 FR 75590 行、缺口清单追加第十九批、陷阱表新增六条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行）、`overview.md`（本 0w 节、顶部计数）。现为 **58 份 sources / 29 张 capabilities / 91 份 md**。
 - **遗留缺口（诚实标注）**：① **2008 农场法案**（Pub. L. 110–246）与 **2014 农场法案**（Pub. L. 113–79）**本体**未归档；② **FMIA 法条正文**（21 U.S.C. 601–695）未归档——本件反复援引 601(w)(2)、601(m)、602、603–607、610、621、623、625、661(c)(2)，但均未附条文原文；③ **2011 提案**（76 FR 10434）未归档（本件只转述要点与终版差异）；④ **FSIS 风险评估本体**（2014-12 更新版）未归档（本件只引结论：孔雀石绿 9%、龙胆紫 2% 阳性；沙门氏菌为优先危害）；⑤ **FSIS–FDA MOU**（2014-04-30）未归档；⑥ **2014-09-19 进口规则**（79 FR 56220）未归档；⑦ **AMS 7 CFR part 60**（COOL）未归档；⑧ 残留限值数值仍在 **21 CFR part 556** 与 **40 CFR part 180**，未归档。
 - **转换质量说明**：三栏跨栏断句**未逐处合并**（如 DATES 段「adequate documentation / showing the equivalence…」），引用时按语义接读，不影响内容准确性；**脚注保留原位**（[1]–[10] 散落相关段落之后）；**27 行表格**由几何检测还原，单元格存在三栏切分造成的连字（如 `In-`/`dustry`），引用数值须核原页。
+
+## 0x. 2026-12-02 第二十批补档：40 CFR Part 180 Subpart C《Specific Tolerances》（农药残留容许量）
+
+- 用户先后提供两份 Part 180 材料，**取舍过程本身是本批最值得记的一件事**：
+  1. 先给的是 MinerU 转换的 **Part 180 全 Part（CFR 7-1-15 版）**，16,149 行 / 157 万字符。经量化检查发现**质量不可用于查限值**：880 个 `<table>` 中 **71.7% 行数 ≤15**（表格大面积截断），commodity 行与数值行**互相串扰**（如 §180.211 表后紧接 §180.215 的片段），§180.1 的 (e)(f)(g) 各款被冲散到不同位置，目录页与正文混排。
+  2. 随后用户补上 **eCFR 官方 PDF（Subpart C，2026-11-30 版，729 页 / 4.2 MB / 472 书签）**。PyMuPDF 文本层提取，**表格完整**（180.103 Captan 从原 PDF p.12 抽 8 组 commodity/ppm 对，与本文件逐行比对全部命中）。
+  - **结论**：MinerU 那份**不作为限值依据、未单独归档**；其价值仅在于提示 Part 180 全 Part 的范围（含 A/B/D/E 的条号存在），已写入源文件 frontmatter 的 `covers` 与 `limitation`。
+- **补齐的缺口**：本包自建包起就有五六处卡写着「农药限值看 40 CFR part 180」，但**一直只有出处指向、没有底本**。本批闭合——§539.2(c) 从此可以落到具体数值。同时闭合第十九批点名的「**40 CFR part 180 未归档**」。
+- **本件规模**：**428 条**（§180.101–180.732）、**1053 张相容许量表**（1034 张双列 + 18 张三列 + 1 张 Commodity1）、438 行目录。
+- **§180.101 三条通则（查值之前必须先读）**：
+  1. **时点**：默认只管「residues resulting from their application **prior to harvest or slaughter**, unless otherwise stated」——表里出现 `postharvest` 是**该条明文写出的例外**，不是通则默认。
+  2. **单位**：**ppm 是重量比**（parts by weight per million parts by weight），即 **1 ppm = 1 mg/kg = 1 g/t**，**不是 mg/L**。
+  3. **方法**：判定用哪套分析方法**不是任选**，法定指向 **FDA《Pesticide Analytical Manual》**。
+- **四款结构**：**(a) General** → **(b) Section 18 emergency exemptions**（FIFRA 第 18 条紧急豁免，多为 [Reserved]）→ **(c) Tolerances with regional registrations**（地区性登记）→ **(d) Indirect or inadvertent residues**。**同一条可能有多张表**（如 §180.111 的 (a) 与 (c)），引用必须说明所属款项。
+- **三列表的 `Expiration/revocation date` 列**：带此列的容许量**已设定撤销期**——有日期即该日期后失效，`None` 才是未设撤销日期。**查值忽略此列会引到正在撤销的限值**。
+- ⚠️ **方向三分（本批最容易误用处）**：**农药 → 本件**；**兽药（含抗生素）→ 21 CFR part 556**（本包未归档）；**孔雀石绿、结晶紫、氯霉素、硝基呋喃 → 美国禁用、不设容许量**，判定走**检出即违规**，在 Part 180 里查不到是正常的。这在 §539.2 里就是 **(b) 与 (c) 两款之别**。另已再次确认：**限值设定权在 EPA 与 FDA，不在 FSIS**（80 FR 75590 序言 XI.K）。
+- **判定链三条**：① 超标 → **§539.2(c)(d)** 判废；已进入流通则按 Directive 14,010.1 XI.A **整批视为掺杂**并报 District Office。② 掺假定性 → **§531.1 Adulterated (2)(ii)**「pesticide chemical which is unsafe within the meaning of **section 408 of the FFDCA**」，而 408 条 = **21 U.S.C. 346a**，正是 Part 180 的 Authority 一栏所列。③ 无容许量 → 按 408 条属「不安全」，**但此推论可能被 Subpart D 的豁免中断**，而 Subpart D 本包未归档——所以这一层必须声明查不了。
+- ⚠️ **诚实边界（本批最重要的自我限制）**：本件**只**能回答「某个已列名的农药、对某个已列名的 Commodity 的容许量数值」。**Subpart A / B / D / E 本包均未归档**，所以：**作物组成员（§180.41）、豁免状态（Subpart D）、相关农药累加（§180.3）、零容许量（§180.5）四件事全都查不了**。能力卡 §五给了逐项可用度表。
+- **转换处理**：`pdf2md_convert.py` 在 729 页上超时，改用 PyMuPDF 文本层直接提取；清除 5 类 eCFR 页眉页脚；表头有 6 种排布变体（`Commodity`+`Parts per million` 单行/折行、`Parts Per Million`、`Commodity1` 等）统一识别为 1110 处；commodity 与数值在原文中**分行排布（非真表格）**，按「commodity 行 + 数值行」成对还原，**理论上存在极少数错配可能，引用具体限值须核原页**；表脚注保留在表后未并入表格。
+- 索引同步：`SKILL.md`（description 触发词约 25 个、cangjie.source、路由表新增一行、条款直达表新增 40 CFR 180 行、缺口清单追加第二十批、陷阱表新增四条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行）、`overview.md`（本 0x 节、顶部计数）。现为 **59 份 sources / 30 张 capabilities / 93 份 md**。
+- **遗留缺口（诚实标注）**：① **Subpart A**（§180.1 定义与解释、**§180.3 相关农药累加规则**、§180.4 例外、**§180.5 Zero tolerances**、§180.6 乳蛋肉禽政策声明）；② **Subpart B**（§180.7–180.41，含 **§180.40 作物组**、**§180.41 作物组表**）；③ **Subpart D**（免于设定容许量，§180.9xx / §180.1xxx 系列）；④ **Subpart E**（不要求容许量或豁免的农药）；⑤ **21 CFR part 556**（兽药耐受量）；⑥ **FDA《Pesticide Analytical Manual》**；⑦ 40 CFR part 158 / 170 / 156；⑧ **中英文农药名称对照**（法定条文无此内容，不代拟）。
