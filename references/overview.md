@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十四批共 **72 份 sources / 43 张 capabilities / 119 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第三十五批共 **73 份 sources / 43 张 capabilities / 120 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -871,3 +871,48 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
   | **旋毛虫/寄生虫** | **83 FR 25302** | ✅ **本批（指南本身仍缺）** |
   | 沙门氏菌标准 | — | ⚠️ **猪无标准**（已确证） |
   | 判废后处置 / 熟制加工 | Part 314 / 315 | ❌ |
+
+## 1m. 2026-12-02 第三十五批（旋毛虫指南）：FSIS-GD-2016-0002 全文归档
+
+- 用户提供 `Trichinella-Compliance-Guide-03162016.pdf`（**41 页 / 993 KB / 24 书签**）。全文归档为 `sources/FSIS-Guideline-Trichinella-Parasitic-Hazards-Pork-2018.md`（约 127 KB）；参数并入 `references/capabilities/swine-slaughter.md` §七。
+- ⭐ **补上第三十四批点名的最后一块**。当时我写「灭活温度时间表还在指南里，我给不了」——**本批补齐**。
+- **文件身份**：官方指南库编号 **FSIS-GD-2016-0002**，**Issue Date: May 2018**，41 页。配套规则为 **83 FR 25302**（同日发布）。
+- ⚠️ **本机无法直接下载，需说明**：`fsis.usda.gov`、`usda.gov/guidance-documents`、`agriculture.mo.gov` 镜像**均对本机 HTTP 客户端返回 403**（Access Denied / Incapsula 拦截）；WebFetch 对 FSIS 页面可读、对 PDF 直链不可取。**最终由用户提供文件**。
+- ⭐⭐ **三条灭活参数表（本批核心）**：
+
+  **Table 1 — 加热（13 档）**
+
+  | 最低内部温度 | 最短时间 |
+  | --- | --- |
+  | **120 °F (49.0 °C)** | **21 小时** |
+  | 122 °F (50.0) | 9.5 小时 |
+  | 124 °F (51.1) | 4.5 小时 |
+  | 126 °F (52.2) | 2.0 小时 |
+  | 128 °F (53.4) | 1.0 小时 |
+  | 130 °F (54.5) | 30 分钟 |
+  | 132 °F (55.6) | 15 分钟 |
+  | 134 °F (56.7) | 6 分钟 |
+  | 136 °F (57.8) | 3 分钟 |
+  | 138 °F (58.9) | 2 分钟 |
+  | 140 °F (60.0) | 1 分钟 |
+  | 142 °F (61.1) | 1 分钟 |
+  | **144 °F (62.2)** | **瞬时** |
+
+  **Table 2 — 冷冻（按厚度分组）**：**5 °F：Group 1 20 天 / Group 2 30 天**；**−10 °F：10 / 20**；**−20 °F：6 / 12**。Group 1 = 厚度 **≤6 英寸**（15 cm）；Group 2 = **6–27 英寸**（15–69 cm）。
+
+  **Table 2A — 按肉块中心温度**：0 °F / **106 小时**；−5 °F / **82**；−10 °F / **63**；−15 °F / **48**；−20 °F / **35**；−25 °F / **22**；−30 °F / **8**；−35 °F / **½ 小时**。
+  ⚠️ **整胴须冻透**：「To control for Trichinella in **whole pork carcasses**, the product needs to be **frozen solid**」。
+
+  **交叉验证**：Table 1 与 Table 2A 的数值与 **ICT（国际旋毛虫委员会）** 论文（*Food Waterborne Parasitol.* 2019;14:e00041，Appendix A/C）**逐档一致**——该论文注明来源含「FSIS, 2018」。
+- **HPP 与辐照**：**HPP 最低 483 MPa / 1 分钟**（= 70,053 psi；研究依据 Porto-Fett et al., 2010：483 或 600 MPa 分别 1.0 或 0.5 分钟，灭活约 **3.4 log larvae/g**）；**辐照 40–50 krad（0.4–0.6 kGy）** 铯-137，钴-60 或高能 X 射线同水平亦有效。
+  ⚠️ **与 ICT 的 0.3 kGy 不同**——两值均属实但出处不同，**引用须注明来源**。
+- **Option 1 的取样规格（补上 83 FR 转述不足的部分）**：方法须等于或优于 **Magnetic Stirrer Method for Pooled Sample Digestion**；**取样 5 g**（舌/面部肌肉〔咬肌〕/膈肌/颈部肌肉）；⚠️ **散养猪、野猪、牧场猪须取膈肌、前腿或舌**；⚠️ **抗体试剂盒不可接受**（感染后数周才出抗体）。
+  **四项配套义务**：程序备查（含**胴体识别与混合、采样混合、检测、结果传递、单胴复检、阳性/未检/阴性产品明确标识与隔离**）；**人员与实验室须认证**（**AMS Trichinae Analyst Program** 或等效）；**采样受 FSIS 监督**；⚠️ **IIC 收到阴性报告前不得以「无旋毛虫」放行**。
+- ⭐ **一个极重要的实务限定（本批最值得记）**：**按 Table 1 加热杀灭旋毛虫 ≠ 达到沙门氏菌致死**。askFSIS 明确：「Pork products heated to **144 ˚F instantaneous** or another time and temperature combination from **Table 1** … **require safe handling instructions** because **these time and temperature combinations do not achieve sufficient lethality of *Salmonella***」。**故仍属 NRTE，须加贴 SHI。**
+- ⚠️ **另两条限定**：① **干制/盐腌/发酵产品**不能仅靠沙门氏菌致死标准推定已灭旋毛虫（原文「FSIS cannot state with absolute certainty…」）；② **微波不可靠**（「give variable results」）。
+- ⭐ **一个非常实用的判断**：指南明写**生鲜与 NRTE 猪肉「do not need to be treated」**，因为「**customarily well-cooked**」——**这正是多数企业把生鲜猪肉判为 NRLTO 的依据**。
+- ⚠️ **版本状态（如实标注）**：本 PDF **封面第 1 页含「DRAFT」**，但**正文 40 页均无此字样**（全书扫描仅 1 页命中）；**PDF creationDate 与 modDate 均为 2018-05-31**（与 83 FR 25302 同日）；前言为已完成时态；文件名 `03162016` 为 2016-03-16 早期草案命名遗留。**判断为封面模板残留，正文为 2018 正式版**；已在源文件 caveat 与本节如实标注，并建议引用时核官方指南库 `guidelines/2016-0002`。
+- **归档处理**：PDF 文本层可直接提取（非扫描件）；清除 **CRLF 与全部空白行**（11.0 万字符 → 9.7 万字符）+ 每页重复页眉与页码。**⚠️ 表格在文本流中为「逐格换行」形态**（如 120 / 49.0 / 21 hours 分三行），已按原页**重排为可读表放入《校勘补记》第一至三节**；**Table 3 系列腌制表列数极多、无法可靠还原，正文保留原样未重排**，引用须核原页（p.24–31）。
+- **改动文件**：新增 `sources/FSIS-Guideline-Trichinella-Parasitic-Hazards-Pork-2018.md`（约 127 KB）；**更新** `references/capabilities/swine-slaughter.md` §七（补入三表与 HPP/辐照参数）；`SKILL.md`（触发词约 10 个、路由表 +1、条款直达表 +1、源清单表 +1、缺口清单追加第三十五批、陷阱表 +3）；`overview.md`（本 1m 节、顶部计数）。现为 **73 份 sources / 43 张 capabilities / 120 份 md**。
+- **遗留缺口（诚实标注）**：① **9 CFR Part 149**（U.S. Trichinae Certification Program 本体）；② **AMS Trichinae Analyst Program 详情**；③ **askFSIS 关于 SHI 的问答原文**；④ **ICT 论文**（交叉验证用）；⑤ **Table 3 系列腌制参数完整数值**（本件含但列间关系不可靠）；⑥ 前批遗留：**RPPESP**、**90 FR 40257**、**IPP 指令**、**常规烫毛参数**、**Part 314 / 315**。
+- **旋毛虫这条线至此完整**：**规则本体（83 FR 25302）✅ + 指南（FSIS-GD-2016-0002）✅ + 配套指令（FSIS Directive 7320.1 Rev.2，2021-11-23，未归档但内容已知）**。
