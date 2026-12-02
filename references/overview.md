@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第十七批共 **56 份 sources / 27 张 capabilities / 87 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-02 第十八批共 **57 份 sources / 28 张 capabilities / 89 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -279,3 +279,23 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - **编号排版变体**：原文指同一份文件时出现 `14.010.1`（KEY POINTS、IV.J.a、IV.K）与 `14010.1`（IV.M）两种写法，**是同一份指令的两种排版习惯**（FSIS 正式编号用逗号分千位），不是两份文件。
 - 索引同步：`SKILL.md`（description 触发词约 25 个、cangjie.source、路由表新增一行、条款直达表新增一行、缺口清单追加第十七批、陷阱表新增五条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行）、`overview.md`（本 0u 节、顶部计数）、`sampling-14010.1.md`（订正「三种鱼」缺口表述、接口表新增 14,000.1 一行）、`sources/FSIS-Directive-14010.1-…md`（`key_findings` 与 `limitation` 中「三种鱼」缺口两处加闭合注记）。现为 **56 份 sources / 27 张 capabilities / 87 份 md**。
 - **遗留缺口（诚实标注）**：① **9 CFR Part 301 全文未归档**——IV.I 引的 §301.2(3)「unfit for human food」只有条号无措辞；② **80 FR 75590 终版规则本体未归档**（本包只有 84 FR 59678 中国等效认定与该规则的转述）；③ 本指令引的 **6 部下位指令未归档**：12,600.2（可报销超时检验）、**5000.2**（Review of Establishment Data）、5300.1（企业档案）、5420.1（食品防护任务）、7000.1（非食品安全消费者保护）、5620.1（askFSIS）；④ **IPP Help → Catfish Basics → Catfish Speciation** 的形态检索表与图示未归档（三种鱼**名称与学名已给出**，但定种检索工具没有）；⑤ **Food Defense Guidelines for Siluriformes Fish Production and Processing** 未归档；⑥ 鱼种鉴定的实验室方法在 FSIS Eastern / Western Lab，未归档；⑦ 本卡**不提供**任何量化判定线（除原文唯一的 50% 瘀点出血）、任何残留或微生物限值、任何中国侧对标频次。
+
+## 0v. 2026-12-02 第十八批补档：9 CFR Part 301《术语；掺假与错标标准》（定义层，红肉 vs 鱼两套定义对照）
+
+- 用户从 IMA 知识库「输美鲶鱼」上传 eCFR 官方 PDF `9 CFR Part 301 (up to date as of 1-08-2026).pdf`（8 页）。**本 Part 全文只有两条**：§301.1 General（实质是适用范围声明句 + `[69 FR 254, 2004-01-05]` 引注）与 §301.2 Definitions（约 70 个术语，全 Part 实体）。已原样全文归档为 `sources/9-CFR-Part-301-Terminology-Adulteration-Misbranding-2026eCFR.md`。
+- **补的缺口**：第十七批归档 14,000.1 时，我发现 CSI 判废失控须并引 **9 CFR 301.2(3)**，而本包只有条号、没有原文，当时明确标为缺口。现在 **§301.2(3) 的准确措辞可逐字引用**：「If it consists in whole or in part of any **filthy, putrid, or decomposed** substance or is for any other reason **unsound, unhealthful, unwholesome, or otherwise unfit for human food**」。
+- ⚠️ **但补上之后浮现了一个更重要的结论，这是本批真正的收获**：**Part 301 是红肉的定义章，不能直接套到鱼上**。
+  1. **核心术语在定义层面就排除了鱼**：`Livestock` = 「Cattle, sheep, swine, goat, horse, mule, or other equine」；`Meat` = 「cattle, sheep, swine, or goats 的骨骼肌……马属类比」；`Carcass` = 「any slaughtered **livestock**」；`Dead livestock`、`Dying, diseased, or disabled livestock`、`Ready-to-cook (RTC) pork product`、`U.S. Suspect` 亦均为红肉/猪专属。这不是「适用时受限」，是**词本身不指鱼**。
+  2. **鱼的定义在 §531.1（Subchapter F），50 个术语自成一套**：`Fish`、`Fish product`、`Fish byproduct`、`Fish food product`、`Dead fish`、`Dying or diseased fish`、`Farm-raised`、`Producer`、`Slaughter`、`U.S. Detained` 等，且**自带** `Adulterated`、`Misbranded`、`U.S. Condemned`、`U.S. Retained`——不需向 §301.2 借用。
+  3. **Subchapter F 的 530–555 九份源文全文零处引用 Part 301**（逐份 grep，`part 301` 与 `301.x` 全部零命中）。结合 14,000.1 IV.E 的「CSI 只验证 530–555 转致的条款」，**Part 301 不在 CSI 对鱼企业的验证清单内**。
+  4. **故 14,000.1 IV.I 引 §301.2(3) 是指令层面的引用惯例，不是条文转致**：把「unfit for human food」作**通用定性语言**，与 §539.1 / §540.1 **并引**（原文用 `and`，非二选一）。严谨写法：「违反 539.1 / 540.1；产品依 301.2(3)（与 §531.1(3) 同文）构成 unfit for human food」。
+- **两套定义的真实关系：平行两套、同名同模板**（本批逐款比对结果）：
+  - `Adulterated`：**§301.2 是 9 款、§531.1 是 8 款**，唯一实质差异是**第 (9) 款 margarine（人造奶油含动物脂肪）**——鱼无此产品类别故不需。**(1)–(8) 款逐字相同**，包括 **(3) 款**。
+  - `Misbranded`：两处**都是 12 款**，同一模板。
+  - 因此「鱼与红肉的掺假标准差异很大」这个说法在**实体内容上不成立**；差别在**主语、款数、所辖物种**，不在判定逻辑。而「查鱼回 §301.2」是**条号实错**——应回 §531.1。
+  - 最能说明关系的实证：`Capable of use as human food` 在两处是同一句措辞，§301.2 举「**蹄与角**」为天然不可食的例子，§531.1 把例子换成「**鱼须与鱼鳍**」。**同一句法律措辞，换掉例子即成为鱼的规则。**
+- **一个极易踩的坑：`U.S. Condemned` 在两处指的不是同一个东西**。§301.2 指**活体**（「the **livestock** so identified has been inspected and found to be in a **dying condition**」——服务宰前检验）；§531.1 指**产品**（「the **fish, part, or product of fish** … found to be **adulterated and is condemned**」）。因鲇形目**没有宰前检验**（FMIA 603/604 不适用），红肉「活体 `U.S. Condemned` + 产品 `U.S. Inspected and Condemned`」的双术语结构**在鱼里不存在**——鱼只有一个 `U.S. Condemned`，直接指产品，另多一个 `U.S. Detained`（鱼专属）。
+- **另两条易错**：① **§301.2(3) 不能窄读成「只有腐败才构成掺假」**——原文有「**or is for any other reason** unsound, unhealthful, unwholesome, or otherwise unfit for human food」，是兜底款；② **§531.1 的 Misbranded (7)(8) 保留「part 319」措辞是沿用模板未改写的痕迹**，鱼的标签实体路径是 **§541.7**（(d)(2) 鮰科限制 + (a)(f)(g) 转致），不能只回 319。
+- **原件缺陷（已归位去重、未改实质文字）**：① **§301.1 被打印版错排到 §301.2 适用范围段之后**；② **§301.2 的 (a)(b) 适用范围段被夹入页脚**（中间插入「This content is from the eCFR and is authoritative but unofficial.」）；③ **Misbranded (8)(9)(10)(11)(12) 在打印版中重复一次**（p.5→p.6 交界视觉块重复，**非法规重复设款**），已去重；④ **`paragraphs (aa)(2)(ii)…` / `paragraph (vv)(7)(ii)` / `paragraph (zz)` 中的 `aa`/`vv`/`zz` 是 eCFR enhanced display 的款索引标签，不是法规正文**，保留原样并加注；⑤ `Meat.` 项下的 `[Reserved]` 是曾删除保留的款，非排版错误。
+- 索引同步：`SKILL.md`（description 触发词约 25 个、cangjie.source、路由表新增一行、条款直达表新增 §301 行并扩展 §531.1 行、缺口清单追加第十八批、陷阱表新增六条）、`capability-index.md`（能力卡表新增一行、源清单表新增一行、条文原文行加入 301）、`overview.md`（本 0v 节、顶部计数）。现为 **57 份 sources / 28 张 capabilities / 89 份 md**。
+- **遗留缺口（诚实标注）**：Part 301 引用的 **11 个 Part 本包多数未归档**——**309**（宰前检验）/ **311**（冷藏处置）/ **312**（官方器具）/ **313**（人道屠宰，**对鱼不适用**）/ **314**（判废物料，§314.3、§314.10）/ **315**（熟制豁免）/ **316**（检验图记）/ **317**（标签）/ **319**（身份与装填标准）/ **325**（运输，§325.11、§325.13）/ **327.6**（进口检验）。另 **§301.1 的 `[69 FR 254, 2004-01-05]` 修订内容**未追溯；**§531.1 `U.S. Detained` 与 `U.S. Retained` 的具体分别**未细拆（本包只确认二者并存且 `U.S. Detained` 为鱼专属）；本卡**不提供**任何掺假/错标的判定阈值、案例或量化标准——只有条文定义本身。
