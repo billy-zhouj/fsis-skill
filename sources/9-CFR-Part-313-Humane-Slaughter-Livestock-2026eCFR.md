@@ -12,7 +12,7 @@ status: **现行条文**（eCFR 2026-11-30 版）
 ⛔ **本对家禽的核心结论：Part 313 不适用于家禽。** 见 key_findings ①
 covers: **7 条**：§313.1 牲畜围栏、通道与坡道；§313.2 牲畜的驱赶与处置；§313.5 化学法（二氧化碳）；§313.15 机械法（击晕枪 captive bolt）；§313.16 机械法（枪击）；§313.30 电击致晕或电击屠宰；§313.50 对设备、通道、围栏或隔间加挂标签以防止不人道屠宰；**§313.90 [Reserved]**
 key_findings: ⛔ **① 本 Part 只适用于「livestock（牲畜）」，不适用于家禽——本批最重要结论，已多重实证**：(a) **标题即「Humane Slaughter of Livestock」**（牲畜的人道屠宰），全篇用 livestock/animals，**不用 poultry**；(b) **全文 2.6 万字符检索：`poultry` 仅 1 次命中**，且该 1 次出现在**章标题**（Subchapter A「…Mandatory Meat and Poultry Products Inspection…」）里，**不是 Part 313 条文**；**`bird` / `chicken` / `turkey` / `fowl` 各 0 次**；(c) **三条致晕条款逐条列举物种，全部不含家禽**——**§313.5（CO₂）**：「sheep, calves and swine」；**§313.15（captive bolt）**：「sheep, swine, goats, calves, cattle, horses, mules, and other equines」；**§313.16（gunshot）**：「cattle, calves, sheep, swine, goats, horses, mules, and other equines」；**§313.30（electric current）**：「swine, sheep, calves, cattle, and goats」——**四处列举均无家禽**；(d) **上游定义印证**：**9 CFR §301.2 `Livestock`** 定义为「**Cattle, sheep, swine, goat, horse, mule, or other equine**」，**不含家禽**；⭐ **② 家禽人道处理的真实规范落点（本批最有实务价值的发现）**：家禽不受 **7 U.S.C. 1901–1906（Humane Methods of Slaughter Act, HMSA）** 的物种列举覆盖（HMSA 原文列举为 cattle, sheep, swine, goats, horses, mules and other equines），**Part 313 系依该法制定，因此其致晕条款也不覆盖家禽**；家禽的「人道屠宰/良好商业规范」要求走 **PPIA（21 U.S.C. 451 等）与 9 CFR Part 381** 的检验与「良好商业规范」条款，以及 **FSIS 的政策与指令**（如检验员现场观察、企业书面程序），**而非 Part 313 的致晕方式批准**；③ **§313.2(f) 的强制性衔接**：「**Stunning methods approved in § 313.30 shall be effectively applied to animals prior to their being shackled, hoisted, thrown, cast, or cut**」——即「致晕须在吊挂、起吊、抛掷、摔倒或切割**之前**有效实施」，这是 Part 313 对牲畜的**核心强制条款**；④ **§313.2(b) 的 50 V 交流电上限**：接交流市电的电刺棒须经变压器降至**不超过 50 V AC** 的最低有效电压；且**检验员认定为过度使用的任何使用均被禁止**；⑤ **§313.2(d)(2) 禁止拖拽意识清醒的不能移动动物**（已致晕者可拖拽）；**§313.2(e)** 所有待宰栏须供水，**滞留超过 24 小时须供料**，过夜动物须有足够空间躺卧；⑥ **§313.2(c) 禁止用管子、尖锐物体驱赶**；**§313.2(a)** 驱赶须使兴奋与不适最小化，**不得迫使动物快于正常步行速度**；⑦ **§313.1 围栏要求**：保持良好维修、无尖锐突出物、地面防滑（防滑面/花纹面/加齿坡道/冬季用沙）、**U.S. Suspect 与濒死病残畜须有遮盖栏**、布局尽量减少急转弯与方向反转；⑧ **§313.50 的加挂标签机制**：检验员观察到不人道屠宰或处置事件时，须告知企业操作者并要求采取必要措施；若未采取，检验员**对设备、通道、围栏或隔间加挂标签**，被标记者**不得用于该用途**直至纠正；这是 Part 313 **唯一的现场执法手段**；⑨ ⚠️ **§313.1(c) 引用了 `§301.2(xxx)` 与 `§301.2(y)`** ——**原文即如此**（`xxx` 为 eCFR 的占位符，表示该款编号在 §301.2 中为字母序编号段），本件**保留原样**
-version_caveat: ⚠️ 本件为 eCFR **2026-11-30** 版，7 条（§313.90 为 [Reserved]）。Part 313 修订极少（§313.1 自 1988-12-12 后未变，其余多为 1979 年原文）。⚠️ **本件不是家禽的规范**——查家禽的致晕、屠宰操作要求须回 **9 CFR Part 381**（尤其 §381.65 作业与程序、§381.76 宰后剖检）与 FSIS 政策；**7 U.S.C. 1901–1906（HMSA）法条本体本包未归档**
+version_caveat: ⚠️ 本件为 eCFR **2026-11-30** 版，7 条（§313.90 为 [Reserved]）。Part 313 修订极少（§313.1 自 1988-12-12 后未变，其余多为 1979 年原文）。⚠️ **本件不是家禽的规范**——查家禽的致晕、屠宰操作要求须回 **9 CFR Part 381**（尤其 §381.65 作业与程序、§381.76 宰后剖检）与 FSIS 政策；**7 U.S.C. 1901–1906（HMSA）法条已由 6900.2 附件 1 归档**
 extraction_caveat: ⚠️ 原件为 eCFR 打印版 PDF（8 页）。经 PyMuPDF **`get_text('blocks')` 按坐标（先 y 后 x）排序**提取。**页脚清理按既有规则执行（先块匹配、再宽泛 `^9 CFR 313` 回扫），回扫零残留**。**未改动任何实质文字**。⚠️ 遗留：① 目录中 §313.50 的标题与 §313.90 [Reserved] 相邻，已保留原序；② **§313.1(c) 的 `§301.2(xxx)` 与 `§301.2(y)` 为原文形态**，未改动；③ **§313.90 在正文中仅有标题行与 [Reserved] 标注**，无实体内容——属原件状态
 related: sources/9-CFR-Part-381-Poultry-2026eCFR.md（**家禽的真实规范所在**——§381.65 作业与程序、§381.66 冷却、§381.76 宰后剖检）、sources/9-CFR-Part-301-Terminology-Adulteration-Misbranding-2026eCFR.md（**§301.2 `Livestock` 定义——不含家禽**、`Inhumane slaughter or handling in connection with slaughter` 定义引 7 U.S.C. 1901–1906 与本 Part）、sources/9-CFR-Part-310-PostMortem-2026eCFR.md、sources/9-CFR-Part-416-2026eCFR.md、references/capabilities/humane-slaughter-313.md、references/capabilities/poultry-381.md、references/capabilities/terminology-301-531.md
 limitation: ⛔ **三条边界**：① **本 Part 不适用于家禽**（标题限 livestock；poultry 零条文命中；四条致晕/化学条款的物种列举均不含家禽；上游 §301.2 `Livestock` 亦不含）——**不要把它当禽类致晕依据**；② **本 Part 不含家禽的任何条款**，家禽的正确落点是 **9 CFR Part 381** 与 **PPIA**，加上 FSIS 政策与指令；③ **本 Part 只覆盖牲畜**（牛、羊、猪、山羊、马、骡及其他马属）——**鲇形目（鱼）与家禽均不在内**（参见 `terminology-301-531` 对 §301.2 的说明：`Livestock` 不含鱼）。本卡**不提供**家禽致晕方式的技术批准清单、HMSA 与 PPIA 冲突时的效力判断、任何「某企业是否构成不人道屠宰」的认定
@@ -400,7 +400,7 @@ dressed, processed, or prepared under inspection.
 2. **FSIS 政策与指令**（检验员现场观察、企业书面程序）；
 3. **不是** Part 313 的「致晕方式批准」。
 
-⚠️ **本包未归档 HMSA 法条本体（7 U.S.C. 1901–1906）**，上述物种列举系依 §301.2 `Inhumane slaughter` 定义与 Part 313 各条列举反推，**HMSA 原文须另行核对**。
+✅ **HMSA 法条已由 6900.2 附件 1 归档（7 U.S.C. 1901–1906）**，上述物种列举系依 §301.2 `Inhumane slaughter` 定义与 Part 313 各条列举反推，**HMSA 原文须另行核对**。
 
 ### 三、§313.2 的六款要点（对牲畜的核心义务）
 
@@ -436,7 +436,7 @@ dressed, processed, or prepared under inspection.
 
 | 缺什么 | 在哪 |
 | --- | --- |
-| **7 U.S.C. 1901–1906（HMSA）法条本体** | 未归档。⚠️ **家禽是否受 HMSA 覆盖的判断依据在此** |
+| **7 U.S.C. 1901–1906（HMSA）法条本体** | ✅ 已由 6900.2 附件 1 归档。**家禽是否受 HMSA 覆盖的判断依据在此** |
 | **9 CFR Part 381**（家禽检验与作业） | ✅ 已归档（`sources/9-CFR-Part-381-Poultry-2026eCFR.md`） |
 | **9 CFR §301.2**（`Livestock`、`Inhumane slaughter` 定义） | ✅ 已归档 |
 | **FSIS 关于家禽人道处理的政策与指令** | 未归档 |

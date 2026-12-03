@@ -3786,7 +3786,7 @@ BILLING CODE 3410–DM–P
 
 | 缺什么 | 在哪 |
 | --- | --- |
-| **旋毛虫合规指南全文**（五种选项、5 g 取样部位、灭活温度时间表） | **独立文件**，本包**未归档** |
+| **旋毛虫合规指南全文**（五种选项、5 g 取样部位、灭活温度时间表） | **独立文件**，已归档为 `FSIS-Guideline-Trichinella-Parasitic-Hazards-Pork-2018.md`（FSIS-GD-2016-0002） |
 | **9 CFR 318.10 原时间温度表** | 该条已 [Removed and reserved]；数值转入合规指南与出口库 |
 | **9 CFR 417.2 / 417.5(a)(1) / 500.4(a)** | 除 Part 417 外未归档 |
 | **OIE Terrestrial Animal Health Code (2016)** | 未归档 |

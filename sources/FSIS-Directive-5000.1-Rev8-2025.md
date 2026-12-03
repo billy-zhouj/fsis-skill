@@ -1,3 +1,10 @@
+---
+source: FSIS Directive 5000.1 Rev.8（Verification of Federal Inspection）
+version: Rev.8（2025，文件名标注）
+provenance: 历史批次源文件，本次补写最小 front matter（仅记录文件名/首行可确认信息，未补原始下载日期）
+status: 正文未改动，仅补 front matter
+---
+
 #### UNITED STATES DEPARTMENT OF AGRICULTURE
 
 #### FOOD SAFETY AND INSPECTION SERVICE

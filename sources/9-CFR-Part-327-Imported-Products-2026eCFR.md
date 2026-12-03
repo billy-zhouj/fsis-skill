@@ -1,3 +1,10 @@
+---
+source: 9 CFR Part 327（进口产品）
+version: eCFR 2026 版（文件名标注）
+provenance: 历史批次源文件，本次补写最小 front matter（仅记录文件名/首行可确认信息，未补原始下载日期）
+status: 正文未改动，仅补 front matter
+---
+
 
 PART 327—IMPORTED PRODUCTS
 Authority:
