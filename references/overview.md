@@ -1,6 +1,6 @@
 # 文档概览（阶段 0 整书理解）
 
-本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-03 第三十九批共 **80 份 sources / 45 张 capabilities / 129 份 md**）：
+本技能的一手来源谱系（2026-11-02 建包，此后逐批补档；截至 2026-12-03 第四十批共 **81 份 sources / 46 张 capabilities / 131 份 md**）：
 
 ## 6. FSIS《Sanitation Performance Standards Compliance Guide》（页面更新 2016-03-04）
 
@@ -1073,3 +1073,24 @@ FSIS 辖区企业（肉禽蛋品+鲇形目）的 HACCP 强制义务：书面危�
 - **文书**：按 **6100.2** 说明录入 **PHIS Animal Disposition Report（ADR）**；tagged animal 证书 **FSIS Form 6000-13**；⭐⭐ **FSIS Form 6200-14（Daily Disposition Record）已停用**。
 - ⛔ **物种边界**：6100.6 **只适用牲畜**（牛、羊、猪、山羊）；**禽类没有 §311 判定层**，对应的是 **6100.3 + §381.80 的 IIC 裁量权**。
 - **校验**：13 页 PDF 元数据与封面一致；章节 12 类 + 3 类；19 条关键句回源核对，**MISS 仅为弯引号/措辞差异，逐条确认内容俱在**；全库引用解析零失效，表格与 front matter 检查通过。
+
+## 1r. 2026-12-03 第四十批：FSIS Directive 6900.2 Rev.2（人道处置操作层 + HMSA 原文）
+
+- 用户上传 `6900.2.pdf`（**40 页**，封面「FSIS DIRECTIVE 6900.2 Revision 2 / 8/15/11 / HUMANE HANDLING AND SLAUGHTER OF LIVESTOCK」，注明 **2011-09-15 起执行**）。归档为 `sources/FSIS-Directive-6900.2-Rev2-2011-Humane-Handling.md`，新建能力卡 `references/capabilities/humane-handling-6900.2.md`。
+- ⭐⭐ **本批最大收获不是操作指令本身，而是附件 1（p.27–28）全文收录了 HMSA 法条本体 7 U.S.C. §1901 / §1902 / §1906**——这是 `humane-slaughter-313` 卡自第三十批起标注「未归档、结论系反推」的缺口，**现已闭合**：
+  - **§1901** 国策：人道方法防止不必要痛苦，屠宰与处置 `shall be carried out only by humane methods`；
+  - **§1902(a)** 第一种 humane 方法：单次击打/枪击/电/化学等快速有效致失去痛觉，**`before being shackled, hoisted, thrown, cast, or cut`**，物种逐字列举至 `other livestock`——**poultry 零命中**（家禽不受 HMSA 覆盖由此直接实证）；**§1902(b)** 宗教屠宰是第二种 humane 方法；
+  - **§1906** 宗教豁免：不为保护宗教自由而禁止 ritual slaughter 及相关处置。
+- **三层人道体系至此齐备**：**上位法 HMSA（本件附件1）→ 法条 9 CFR Part 313 → 操作层 6900.2**。
+- ⭐ **本件回答「FSIS 的人道处置制度怎么运转」**：
+  - **egregious inhumane treatment 九种例举**（切/剥清醒动物、过度殴打或拖拽、无设施致跌落、设备碾压清醒动物、致晕后复醒、多次致晕、肢解清醒动物、残废畜暴露恶劣气候、其他不必要痛苦含卡车情形）——**可单一事件成立**，是执法升级门槛；
+  - **HATS 九类验证**（I 恶劣天气 / II 卸车 / III 水料 24 h / IV 宰前 / V 疑似残废 / VI 电刺棒 / VII 滑倒 / VIII 致晕有效性 / IX 轨道清醒动物）；**ISP 04C02 每屠宰班次只录一次**、时间以 **0.25 h 为单位向上取整**、IV 类每班≥0.25 h（极小厂例外）；
+  - ⭐ **稳健系统性方案（robust systematic approach）非强制**——明文 `no regulatory requirement`，且未落实方案本身不是不符合；其法律效果是 egregious 时满足四条件可 **enforcement discretion → NOIE 代 suspension**；附件 3 给稳健方案审查清单（初始评估 / 设施设计与 SOP / 持续评估 / 响应）；
+  - **执法四档**：无伤 NR → 有伤 NR+贴签 → egregious 立即 regulatory control + 建议 **§500.3(b) suspension** → 无稳健方案但立即停检会致更多动物受苦时**延迟停检**，⭐ **只允许 "kill-down" 不允许 "kill-out"**；
+  - **二次入口**：IPP 验证动物不从 IPP 不知情/致伤/设备不当的入口进入；发现后 **§309.13 控制判废畜 + §500.2 贴签封入口**，设备/通道/围栏问题按 **§313.50**；
+  - **二十八小时法（49 USC 80502）**：⭐ **调查主体是 APHIS**（IPP 观察、询问、写 MOI 并经指挥链转介，不自己处罚）；
+  - **宗教屠宰**：IPP 问明类型/时间/执行人，验宰前 §313.1/.2，**不干涉**定位与宗教切口，⭐ **验证切口及放血切口后、动物失去意识前不得做 dressing**；
+  - **custom exempt**：FMIA **21 U.S.C. 610(b)** 使 HMSA 适用于厂内**全部**动物（含 custom exempt），后续按 Directive 5930.1 §X.B。
+- ⛔ **物种边界**：6900.2 **只管牲畜**，家禽走 **6100.3 + §381.80** 的 IIC 裁量。
+- ⚠️ **时效边界**：本件签发 2011 年，正文 **PBIS / eADRS / HATS / ISP 04C02** 是当时制度，p.9 已预告迁 **PHIS**——**记录做法须核现行指令**；但 §313.50 / §500.2–500.4 的法律锚点未变。
+- **校验**：40 页 PDF 元数据与封面一致；9 章 + 5 附件、页界标记 40 处齐全；**43 条关键句回源 40 条精确命中**，3 条 MISS 均为校核字符串自身弯引号/跨行断字/措辞差异（已逐条回原文确认内容俱在）；章节与定义逐项核对；全库引用解析、表格与 front matter 检查通过。
